@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title> Web sederhana untuk bububkuuu 💗</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#681638;background:#fff0f7;overflow-x:hidden}
+section{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:34px 17px;position:relative}
+.bg1{background:radial-gradient(circle at 20% 20%,#ffd3e6 0,#fff0f7 38%,#ffc5df 100%)}
+.bg2{background:linear-gradient(180deg,#fff0f7,#ffe0ed)}
+.card{width:min(820px,94vw);padding:38px 24px;border:2px solid #fff;border-radius:34px;background:#ffffffd9;box-shadow:0 22px 75px #bd326340;text-align:center;backdrop-filter:blur(8px)}
+.heart{font-size:76px;animation:pulse 1.25s infinite}
+.badge{display:inline-block;background:#f45191;color:#fff;padding:9px 18px;border-radius:999px;font-weight:700}
+h1{font-size:clamp(43px,11vw,82px);line-height:.95;margin:15px 0;color:#ed4386;text-shadow:3px 4px #ffc7dd}
+h2{color:#df3979;font-size:29px}
+h3{color:#e34a85}
+p{font-size:18px;line-height:1.85}
+button{border:0;background:#ef4788;color:#fff;border-radius:999px;padding:15px 27px;font-size:17px;font-weight:700;box-shadow:0 9px 25px #ef478850;cursor:pointer}
+button:active{transform:scale(.96)}
+#universe{display:none}
+.gate-note{font-size:14px;color:#9d5b78}
+.timeline{text-align:left;max-width:650px;margin:25px auto}
+.item{background:#fff3f8;padding:18px 19px;border-radius:20px;margin:14px 0;border-left:5px solid #f0649c}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
+.gallery img{width:100%;height:230px;object-fit:cover;border-radius:20px;box-shadow:0 8px 24px #8c255030;cursor:pointer;transition:.25s}
+.gallery img:hover{transform:scale(1.02)}
+.video{margin:22px auto;border-radius:22px;overflow:hidden;background:#000;box-shadow:0 12px 35px #9d285440}
+video{display:block;width:100%;max-height:72vh}
+.letter{text-align:left;background:#fff2f8;padding:24px;border-radius:23px;line-height:2;font-size:18px}
+.reason{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:20px 0}
+.pill{background:#ffd3e5;padding:10px 15px;border-radius:999px}
+.secret{margin-top:30px;padding:25px;background:#fff4f9;border-radius:25px}
+#secretMessage{display:none;margin-top:22px}
+.float{position:fixed;bottom:-45px;z-index:20;animation:up linear forwards;pointer-events:none}
+.light{position:absolute;width:8px;height:8px;background:#fff;border-radius:50%;opacity:.65;animation:twinkle 2s infinite}
+.small{font-size:14px;color:#9d5b78}
+footer{padding:30px;text-align:center;background:#ffd7e8;color:#8b3158}
+@keyframes pulse{50%{transform:scale(1.14)}}
+@keyframes up{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+@keyframes twinkle{50%{opacity:.15;transform:scale(.6)}}
+@media(max-width:560px){.gallery{grid-template-columns:1fr}.gallery img{height:300px}.card{padding:30px 17px}}
+</style>
+</head>
+<body>
+
+<section class="bg1" id="gate">
+<div class="card">
+<div class="heart">💗</div>
+<span class="badge">Feni Dwi Kartina</span>
+<h1>A Little<br>Universe<br>for Peni</h1>
+<h2>Dika ❤️ Peni</h2>
+<p>Web ini cumann tentanng kitaaa sayaanggkuuu</p>
+<p class="gate-note">🔐 Ada satu dunia kecil yang menunggu kamu.</p>
+<button onclick="enterUniverse()">Masuk ke dunia kita 💕</button>
+</div>
+</section>
+
+<div id="universe">
+
+<section class="bg2">
+<div class="card">
+<span class="badge">19 September 2025</span>
+<h1>Awal Cerita</h1>
+<h2>Hari ketika semuaa hal tentang sedi dan senang kita dimulai 💗</h2>
+<p>Sejak tanggal itu, ada satu nama yang pelan-pelan jadi bagian penting dari hari-hariku eak.</p>
+<div class="timeline">
+<div class="item"><b>🌱 14 September 2025</b><br>Hari pertama cerita Ardika dan Peni dimulai.</div>
+<div class="item"><b>💕 Setelahnya</b><br>Banyak waktu, tawa, momen kecil, dan kenangan yang akhirnya jadi berarti.</div>
+<div class="item"><b>♾️ Sekarang</b><br>Masih ada dua orang yang memilih untuk tetap berjalan bersama.</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h1>Kenapa Peni?</h1>
+<h2>dari sekian banyak manusia...</h2>
+<div class="reason">
+<span class="pill">💗 Senyumnya</span>
+<span class="pill">🌷 Caranya memperlakukanku</span>
+<span class="pill">⏰ Waktu yang dia kasih</span>
+<span class="pill">🤍 Kesabarannya</span>
+<span class="pill">💓 sifat mu</span>
+</div>
+<p>Dan entah kenapa, dari sekian banyak manusia di dunia ini...</p>
+<h2>aku memilih kamu.</h2>
+</div>
+</section>
+
+<section class="bg2">
+<div class="card">
+<h1>Kenangan Kita 📸</h1>
+<p>Beberapa potongan kecil dari cerita yang ingin aku simpan.</p>
+<div class="gallery">
+<img src="foto1.jpg" alt="Kenangan Ardika dan Peni">
+<img src="foto2.jpg" alt="Kenangan Ardika dan Peni">
+<img src="foto3.jpg" alt="Kenangan Ardika dan Peni">
+<img src="foto4.jpg" alt="Kenangan Peni">
+<img src="foto5.jpg" alt="Kenangan Ardika dan Peni">
+<img src="foto6.jpg" alt="Kenangan Ardika dan Peni">
+<img src="foto7.jpg" alt="Kenangan Ardika dan Peni">
+<img src="foto8.jpg" alt="Kenangan Ardika dan Peni">
+<img src="foto9.jpg" alt="Kenangan Ardika dan Peni">
+</div>
+<p class="small">Klik foto untuk melihat lebih besar 💕</p>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h1>Satu Video 🎥</h1>
+<h2>Vidio pertama kali kita mam eskyim.</h2>
+<div class="video">
+<video controls playsinline preload="metadata">
+<source src="kenangan.mp4" type="video/mp4">
+Browser kamu belum bisa memutar video ini.
+</video>
+</div>
+<p>Ini bukan cuma video. Ini salah satu awal dari cerita kita.</p>
+</div>
+</section>
+
+<section class="bg2">
+<div class="card">
+<span class="badge">Dari Ardika untuk Peni</span>
+<h1>Terima Kasih</h1>
+<div class="letter">
+Aku sayang kamu.<br><br>
+Terimakasih telah jadi manusia favoritku selama ini.<br>
+Makasih udah bertahan ama aku yakk.<br>
+Makasii udah luangin waktu kamu buat aku.<br>
+Makasiii udah hargain aku.<br>
+Makkasii udah sayang ke aku.<br>
+Makaasii untuk semuanya yakk sayyangkuuu.<br><br>
+Aku sayang kamu. ❤️
+</div>
+</div>
+</section>
+
+<section>
+<div class="card">
+<div class="secret">
+<h2>Jangan dipencet yang dibawah... 🤫</h2>
+<p class="small">pesan penutup</p>
+<button onclick="openSecret()">💗</button>
+<div id="secretMessage">
+<h2>Neh ngeyel, sebenarnya</h2>
+<p>Aku cuma mau bilang...</p>
+<h1 style="font-size:clamp(34px,8vw,60px)">Aku sayang banget sama kamu sayangkuuu ❤️</h1>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<strong>Dika ❤️ Peni</strong><br>
+19 September 2025 · A Little Universe for Peni
+</footer>
+</div>
+
+<script>
+function enterUniverse(){
+ document.getElementById('universe').style.display='block';
+ document.getElementById('universe').scrollIntoView({behavior:'smooth'});
+ burst();
+}
+function openSecret(){
+ document.getElementById('secretMessage').style.display='block';
+ burst();
+}
+function burst(){
+ const icons=['❤️','💗','💕','💖','🌸','✨'];
+ for(let i=0;i<35;i++){
+   const e=document.createElement('div');
+   e.className='float';
+   e.textContent=icons[Math.floor(Math.random()*icons.length)];
+   e.style.left=Math.random()*100+'vw';
+   e.style.fontSize=(18+Math.random()*30)+'px';
+   e.style.animationDuration=(3+Math.random()*4)+'s';
+   document.body.appendChild(e);
+   setTimeout(()=>e.remove(),7500);
+ }
+}
+document.querySelectorAll('.gallery img').forEach(img=>{
+ img.addEventListener('click',()=>window.open(img.src,'_blank'));
+});
+</script>
+</body>
+</html>
